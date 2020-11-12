@@ -7,3 +7,4 @@ Para el primer entregable del proyecto se va a programar un servidor y un client
 1. Investigar sobre el algoritmo de encriptación MD5 para comparar los hash de los archivos seleccionados y los hash malignos que contiene el servidor
 2. Elaborar la conexión Cliente con Servidor utilizando a través de sockets en Python para el envío y recepción de hash e información de alguna anomalía encontrada.
 
+Referencias Bibliográficas
