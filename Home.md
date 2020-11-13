@@ -8,3 +8,5 @@ Para el primer entregable del proyecto se va a programar un servidor y un client
 2. Elaborar la conexión Cliente con Servidor utilizando a través de sockets en Python para el envío y recepción de hash e información de alguna anomalía encontrada.
 
 # Referencias Bibliográficas
+Python Org. (2019). tkinter — Python interface to Tcl/Tk. Recuperado de https://docs.python.org/3/library/tkinter.html
+GeeksforGeeks. (2020). Create Table Using Tkinter. Recuperado de https://www.geeksforgeeks.org/create-table-using-tkinter/
