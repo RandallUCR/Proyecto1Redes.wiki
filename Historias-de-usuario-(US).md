@@ -1,6 +1,7 @@
 # SPRINT #1
+
 # US 1
-## Como desarrollador quiero crear una base de datos en MySQL donde el servidor pueda almacenar los hash que representan a un virus
+## Como desarrollador quiero crear una base de datos en MySQL donde el servidor pueda almacenar los hash que representan a un virus y comunicación con sockets entre cliente y servidor 
 # US 2
 ## Como administrador quiero obtener el identificador de los clientes que están conectados al servidor
 # US 3
