@@ -12,5 +12,4 @@ Python Org. (2019). tkinter — Python interface to Tcl/Tk. Recuperado de https:
 GeeksforGeeks. (2020). Create Table Using Tkinter. Recuperado de https://www.geeksforgeeks.org/create-table-using-tkinter/
 Lázaro, E. (2019). Cómo conectarse a MySQL usando Python. Recuperado de https://www.neoguias.com/como-conectarse-a-mysql-usando-python/
 Josue, (2016). Crear un servidor capaz de atender multiples clientes en python 3.6. Recuperado de https://es.stackoverflow.com/questions/62936/crear-un-servidor-capaz-de-atender-multiples-clientes-en-python-3-6
-
 Recursos Python, (2014). Servidor TCP Multi-hilo Recuperado de https://recursospython.com/codigos-de-fuente/servidor-tcp-multi-hilo/
