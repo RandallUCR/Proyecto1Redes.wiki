@@ -10,3 +10,4 @@ Para el primer entregable del proyecto se va a programar un servidor y un client
 # Referencias Bibliográficas
 Python Org. (2019). tkinter — Python interface to Tcl/Tk. Recuperado de https://docs.python.org/3/library/tkinter.html
 GeeksforGeeks. (2020). Create Table Using Tkinter. Recuperado de https://www.geeksforgeeks.org/create-table-using-tkinter/
+Lázaro, E. (2019). Cómo conectarse a MySQL usando Python. Recuperado de https://www.neoguias.com/como-conectarse-a-mysql-usando-python/
