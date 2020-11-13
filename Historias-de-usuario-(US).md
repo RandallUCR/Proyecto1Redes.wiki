@@ -10,7 +10,7 @@
 # US 5
 ## Como usuario quiero seleccionar un directorio en la sección de clientes y que este se ejecute para detectar los archivos que tienen virus
 # US 6
-
+## Como desarrollador quiero hacer un método que obtenga lo hash de los archivos del directorio solicitado y compararlo con los hash malignos que contiene la base de datos del servidor, por medio del algoritmo MD5
 # US 7
 
 # US 8
