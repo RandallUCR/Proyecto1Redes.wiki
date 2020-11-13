@@ -2,6 +2,7 @@
 
 *  Cuando se corre la interfaz se visualiza una ventana con las listas de los virus encontrados por los clientes, y se listan los clientes conectados en ese momento.
  
+![image](https://user-images.githubusercontent.com/43789304/99026257-343cf480-2530-11eb-9b42-d5bf973018d8.png)
 
 # CLIENTE
 
